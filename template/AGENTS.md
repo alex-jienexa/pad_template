@@ -10,6 +10,10 @@ Read this file before acting. The durable project instructions live in `.agent/`
 4. Read the assigned task, linked requirements, and relevant ADRs.
 5. Confirm scope and acceptance criteria before changing files.
 
+## Product principle
+
+**One gameplay task — one clear user scenario.** Design from the user's goal and complete journey, not from existing commands or internal modules. Prefer a discoverable entry point that guides the user through existing capabilities. Avoid forcing users to memorize technical IDs or command names. Make choices optional only when the system can resolve them unambiguously. Preserve authorization and source-of-truth boundaries, and provide clear progress, success, failure, and recovery feedback. Apply this principle to analysis, implementation, review, and documentation; record the intended user scenario in task plans and acceptance criteria.
+
 ## Safety
 
 - Never use `git reset --hard`, `git clean`, force push, or history rewriting without explicit human approval for that exact operation.
